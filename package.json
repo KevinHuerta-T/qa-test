@@ -1,0 +1,22 @@
+{
+  "name": "qa-interview-cypress",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "cypress run --spec \"cypress/e2e/api/**/*.cy.ts,cypress/e2e/ui/**/*.cy.ts\"",
+    "test:api": "cypress run --spec \"cypress/e2e/api/**/*.cy.ts\"",
+    "test:ui": "cypress run --spec \"cypress/e2e/ui/**/*.cy.ts\"",
+    "test:headed": "cypress run --headed --spec \"cypress/e2e/ui/**/*.cy.ts\"",
+    "test:bug": "cypress run --spec \"cypress/e2e/bugs/**/*.cy.ts\"",
+    "test:all": "cypress run",
+    "open": "cypress open",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "cypress": "16.5.0",
+    "cypress-mochawesome-reporter": "5.0.0",
+    "mocha": "12.0.3",
+    "typescript": "7.0.2"
+  }
+}
